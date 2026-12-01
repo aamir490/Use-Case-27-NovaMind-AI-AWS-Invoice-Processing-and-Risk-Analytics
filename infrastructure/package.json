@@ -1,0 +1,27 @@
+{
+  "name": "invoice-intelligence-infrastructure",
+  "version": "1.0.0",
+  "description": "AWS CDK infrastructure for the Invoice Intelligence Platform",
+  "main": "bin/app.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test:safeguards": "powershell -NoProfile -ExecutionPolicy Bypass -File ../deployment/tests/DeploymentGuard.Tests.ps1",
+    "deploy": "powershell -NoProfile -ExecutionPolicy Bypass -File ../deployment/Invoke-Cdk.ps1 -Action deploy -Environment dev -Profile novamind -Region us-east-1",
+    "deploy:dev": "powershell -NoProfile -ExecutionPolicy Bypass -File ../deployment/Invoke-Cdk.ps1 -Action deploy -Environment dev -Profile novamind -Region us-east-1",
+    "diff": "powershell -NoProfile -ExecutionPolicy Bypass -File ../deployment/Invoke-Cdk.ps1 -Action diff -Environment dev -Profile novamind -Region us-east-1",
+    "synth": "cdk synth --context env=dev",
+    "destroy": "powershell -NoProfile -ExecutionPolicy Bypass -File ../deployment/Invoke-Cdk.ps1 -Action destroy -Environment dev -Profile novamind -Region us-east-1"
+  },
+  "devDependencies": {
+    "@types/node": "20.x",
+    "aws-cdk": "2.1138.0",
+    "typescript": "~5.4.0",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.266.0",
+    "constructs": "^10.0.0",
+    "source-map-support": "^0.5.21"
+  }
+}

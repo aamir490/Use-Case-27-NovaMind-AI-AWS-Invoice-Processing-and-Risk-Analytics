@@ -1,0 +1,7 @@
+{
+  "tenant_id": "verified-tenant",
+  "invoices": [
+    {"invoice_id": "inr-1", "vendor_name": "Northwind", "risk_level": "HIGH", "risk_score": 88, "currency_details": {"status": "RESOLVED", "code": "INR", "summary_minor": {"total_amount": 12500}}},
+    {"invoice_id": "usd-1", "vendor_name": "Contoso", "risk_level": "LOW", "risk_score": 12, "currency_details": {"status": "RESOLVED", "code": "USD", "summary_minor": {"total_amount": 2500}}}
+  ]
+}

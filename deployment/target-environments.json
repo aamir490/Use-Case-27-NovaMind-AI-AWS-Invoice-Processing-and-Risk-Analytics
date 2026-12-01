@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "environments": {
+    "dev": {
+      "profile": "novamind",
+      "accountId": "357001292388",
+      "region": "us-east-1",
+      "iamUser": "firaz-mlops"
+    }
+  }
+}
