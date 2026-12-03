@@ -121,8 +121,7 @@ The project also demonstrates practical engineering decisions: failure-aware pro
 
 ### High-level architecture diagram
 
-
-![NovaMind AI AWS architecture diagram — Built By Aamir](project_pic\Architecture.png)
+![NovaMind AI AWS Architecture — Built by Aamir](project_pic/Architecture.png)
 
 
 The following Mermaid diagram is a **logical architecture**, not a resource-by-resource CloudFormation graph. It omits exact event bindings, storage prefixes and IAM policies. The CDK definitions and deployed templates remain authoritative for those details.
