@@ -178,7 +178,7 @@ flowchart LR
 
 The modern NovaMind AI landing page introduces the AWS-powered intelligent invoice processing and financial risk analytics platform.
 
-![Landing Page](project_pic\ligh-front-page.png)
+![Landing Page](project_pic/ligh-front-page.png)
 -
 ![Landing Page](project_pic/NovaMind_AI_frontpage.png)
 
